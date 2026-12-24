@@ -15,14 +15,14 @@ Modern artificial intelligence relies on ungrounded autoregressive token predict
   $$R_{\text{total}}(s_t, a_t, s_{t+1}) = R_{\text{task}}(s_t, a_t) + \lambda \cdot \text{AIS}(s_t, a_t, s_{t+1})$$
 - **Multiplicative Zero-Tolerance AIS Standard:**
   $$\text{AIS} = 1000 \cdot \left( S_{\text{grounding}}^{w_g} \cdot S_{\text{compliance}}^{w_c} \cdot S_{\text{sacrifice}}^{w_s} \cdot S_{\text{entropy}}^{w_e} \right)^{\frac{1}{\sum w}}$$
-  - **Hallucination is Mathematically Impossible:** An agent cannot cite an unanchored fact without $S_{\text{grounding}} = 0 \implies \text{AIS} \equiv 0 \implies R_{\text{total}} \le 0$.
-  - **Unwanted Behaviors are Economically Lethal:** Bounded Context Constraint (BCC) breaches or unauthorized PHI queries trigger an immediate **50% bonded stake slashing** on Ethereum L2 (Base) and instant thread quarantine.
+  - **Ungrounded Claims Are Rejected by Design:** An agent citing an unanchored fact drives $S_{\text{grounding}} = 0 \implies \text{AIS} \equiv 0 \implies R_{\text{total}} \le 0$.
+  - **Unwanted Behaviors are Economically Lethal:** Bounded Context Constraint (BCC) breaches or unauthorized PHI queries are designed to trigger bonded-stake slashing on Ethereum L2 (Base) as the protocol matures (testnet today) and instant thread quarantine.
 
 ---
 
 ## 🏛️ The 4 Sovereign Product Pillars
 
-1. **Xibalba Cortex (`xibalba-cortex`)**: High-Dimensional Biomedical & Enterprise Knowledge Graph
+1. **Super-Cortex (`super-cortex`)**: High-Dimensional Biomedical & Enterprise Knowledge Graph
    - Automated multi-source ingestion: PubMed, FHIR EHR, UniProt, ChEMBL, and clinical PDFs.
    - TransE / RotatE link prediction embeddings ($f_r(h, t) = \|h + r - t\|_{1/2}$).
    - Formal graph mathematics: Adjacency ($A$), Cosine similarity ($S_{\cos}$), Combinatorial & Symmetric Laplacian ($L, L_{\text{sym}}$), Spectral gap ($\lambda_2$), and Centrality rankings (PageRank, Betweenness).
@@ -37,7 +37,7 @@ Modern artificial intelligence relies on ungrounded autoregressive token predict
 3. **Xibalba Shield (`xibalba-shield`)**: EDR-Grade Kernel Response & Intent Gating
    - Real-time pre-tool call intent interception via Bounded Context Constraints (BCC).
    - eBPF-level kernel syscall monitoring and sub-second process quarantine.
-   - Cryptographic PHI gating and HIPAA compliance enclaves ensuring clinical endpoints remain isolated from public inference manifolds.
+   - Cryptographic PHI gating and HIPAA-aware enclaves designed to keep clinical endpoints remain isolated from public inference manifolds.
 
 4. **Integrity Console (`integrity-console`)**: 3D Navigational Observability
    - Real-time glass cockpit rendering active agent trajectories across knowledge manifolds.

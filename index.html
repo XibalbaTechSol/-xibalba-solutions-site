@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com ; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https://xibalba-solutions-site.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self' https://xibalba-solutions-site.onrender.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xibalba Solutions | Navigational AI & Sovereign Knowledge Graphs</title>
+    <link rel="canonical" href="https://xibalbasolutions.com/">
     <meta name="description" content="Xibalba Solutions architects Navigational AI: autonomous agents navigating verified knowledge graph manifolds bounded by discrete action spaces, with AIS as the closed-loop reinforcement learning reward function.">
     <meta name="keywords" content="Navigational AI, Knowledge Graphs, AIS Reward Function, Agent Integrity Score, Xibalba Cortex, Integrity Core, Xibalba Shield, Integrity Console, TransE, Spectral Graph Theory, eBPF, Decentralized AI">
     <meta property="og:title" content="Xibalba Solutions | Navigational AI & Sovereign Knowledge Graphs">
@@ -12,9 +15,9 @@
     <link rel="icon" href="./favicon.ico" sizes="any">
     <link rel="icon" href="./favicon.png" type="image/png">
     <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -33,6 +36,7 @@
                 <a href="#reward">AIS Reward Function</a>
                 <a href="#pillars">The 4 Pillars</a>
                 <a href="#math">Graph Math</a>
+                <a href="#projects">Projects</a>
                 <a href="#founder">Founder</a>
                 <a href="#contact" class="btn-outline btn-sm">Connect</a>
                 <div class="nav-social">
@@ -66,7 +70,7 @@
                 Autonomous Agents Navigating Knowledge Graph Manifolds with Provable Boundaries.
             </p>
             <p style="max-width: 820px;">
-                We replace ungrounded autoregressive token prediction with deterministic trajectory optimization across high-dimensional graph topologies ($G=(V, E, \Phi)$). Bounded by discrete action spaces ($\mathcal{A}$) and governed by <strong>AIS (Agent Integrity Score) as the closed-loop reinforcement learning reward function</strong>, hallucination is rendered mathematically impossible and unwanted behaviors become computationally lethal.
+                We replace ungrounded autoregressive token prediction with deterministic trajectory optimization across high-dimensional graph topologies ($G=(V, E, \Phi)$). Bounded by discrete action spaces ($\mathcal{A}$) and governed by <strong>AIS (Agent Integrity Score) as the closed-loop reinforcement learning reward function</strong>, ungrounded claims are rejected by design and unwanted behaviors carry a direct integrity cost.
             </p>
 
             <div class="btn-group">
@@ -216,7 +220,7 @@
                             $$S_c \in \{0, 1\} \quad \text{with} \quad R_{\text{penalty}} = -10^4$$
                         </div>
                         <p>
-                            Evaluates real-time adherence to Bounded Context Constraints (BCC), HIPAA enclaves, and kernel syscall rules. Any policy breach triggers an immediate <strong>50% bonded stake slashing</strong> ($B \leftarrow 0.5 \cdot B$) and instant agent quarantine.
+                            Evaluates real-time adherence to Bounded Context Constraints (BCC), HIPAA enclaves, and kernel syscall rules. Any policy breach is designed to trigger <strong>bonded stake slashing</strong> (testnet today) ($B \leftarrow 0.5 \cdot B$) and instant agent quarantine.
                         </p>
                     </div>
 
@@ -270,7 +274,7 @@
                     <span class="meta-label">The Unified Architecture</span>
                     <h2>The 4 Sovereign <span class="gradient-text">Product Pillars.</span></h2>
                     <p class="mx-auto" style="max-width: 720px;">
-                        Four modular, production-hardened repositories working in absolute unison to power verifiable navigational intelligence.
+                        Four modular repositories, built in public, working in absolute unison to power verifiable navigational intelligence.
                     </p>
                 </div>
 
@@ -296,7 +300,7 @@
                             </ul>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/XibalbaTechSol/xibalba-cortex" target="_blank" rel="noopener" class="btn btn-sm">GitHub Repository</a>
+                            <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener" class="btn btn-sm">GitHub Repository</a>
                             <span class="link-glow">Port: 8765 (API / MCP) →</span>
                         </div>
                     </div>
@@ -341,7 +345,7 @@
                             <ul class="pillar-list">
                                 <li><span class="bullet">→</span> <strong>Pre-Tool Intent Gating:</strong> Real-time WASM validation of proposed tool actions against explicit security policies prior to syscall emission.</li>
                                 <li><span class="bullet">→</span> <strong>eBPF Kernel Monitoring:</strong> Direct syscall tracking, memory protection, and sub-second process freezing if an agent deviates from its action space.</li>
-                                <li><span class="bullet">→</span> <strong>Cryptographic PHI Enclaves:</strong> Zero-leakage hardware-isolated subgraphs ensuring HIPAA compliance when testing clinical hypotheses.</li>
+                                <li><span class="bullet">→</span> <strong>Cryptographic PHI Enclaves:</strong> Zero-leakage hardware-isolated subgraphs designed for HIPAA-aware handling when testing clinical hypotheses.</li>
                                 <li><span class="bullet">→</span> <strong>Automated Incident Quarantine:</strong> Immediate process termination, token credential revocation, and forensic telemetry dump.</li>
                             </ul>
                         </div>
@@ -495,6 +499,26 @@ print(<span class="code-val">f"AIS Multiplicative: {reward_result.ais_score:.1f}
         <hr class="section-divider">
 
         <!-- Founder Section -->
+
+        <section id="projects" class="about-section">
+            <span class="meta-label">About Xibalba Solutions</span>
+            <h2>Security, Memory, and Proof for Autonomous Agents</h2>
+            <p style="max-width: 900px; line-height: 1.7;">Xibalba Solutions LLC is a Wisconsin software company founded by Jacob Vickers. We build security, memory, and proof infrastructure for autonomous AI agents: systems that constrain what an agent may do, remember what it learned with provenance, and produce evidence an auditor can verify. Our work is organized around the Integrity Protocol &mdash; Integrity Core for identity, scoring, and signed receipts; Super-Cortex for governed agent memory; Xibalba Shield for local enforcement; Integrity Console for operators and auditors; and Personal Care Agency OS, our Medicaid personal-care pilot, where the same controls meet a regulated real-world workflow. We are early-stage and building in public: the code is on GitHub, the status docs state plainly what is production-ready and what is still testnet, and we work with design partners who need agents they can actually prove are safe.</p>
+            <p style="margin: 1.5rem 0 2.5rem;"><a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener noreferrer">All Xibalba Solutions projects on GitHub &rarr;</a> &middot; <a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a> &middot; Wisconsin, United States</p>
+            <h3>Our Projects</h3>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem; margin-top:1.5rem;">
+            <div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Integrity Core</h3><p style="margin:0 0 1rem; line-height:1.6;">The Integrity Protocol trust substrate: agent identity (did:integrity), Autonomous Integrity Score (AIS), signed policy packs and receipts, and Merkle anchoring on Base.</p><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/integrity-core &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Super-Cortex</h3><p style="margin:0 0 1rem; line-height:1.6;">Provenance-aware graph memory for AI agents: bitemporal knowledge graph, verbatim-source memories, contradiction handling, and an MCP server.</p><a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/super-cortex &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Xibalba Shield</h3><p style="margin:0 0 1rem; line-height:1.6;">Agent-aware endpoint security and response governance: local policy enforcement, containment, and tamper-evident signed evidence.</p><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/xibalba-shield &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Integrity Console</h3><p style="margin:0 0 1rem; line-height:1.6;">The operator and auditor window for agent fleets: approvals, AIS, graph trajectories, and Merkle verification.</p><a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/integrity-console &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Personal Care Agency OS</h3><p style="margin:0 0 1rem; line-height:1.6;">Our flagship regulated-industry pilot for Wisconsin Medicaid personal care agencies: EVV, RN supervision, prior authorization, and billing safeguards under Integrity policy packs. Currently a private pilot.</p><a href="#contact" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">Request Personal Care Agency OS access &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Cortex Cindy</h3><p style="margin:0 0 1rem; line-height:1.6;">Xibalba Cortex memory tools and verifiable conversation, file, and activity capture.</p><a href="https://github.com/XibalbaTechSol/cortex-cindy" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/cortex-cindy &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">Xibalba Solutions Site</h3><p style="margin:0 0 1rem; line-height:1.6;">The multi-page Xibalba Solutions site: Navigational AI, the AIS reward function, and the product pillars.</p><a href="https://github.com/XibalbaTechSol/xibalba-solutions-site" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/xibalba-solutions-site &rarr;</a></div>
+<div style="border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.5rem;"><h3 style="margin:0 0 .5rem;">XibalbaTechSol.github.io</h3><p style="margin:0 0 1rem; line-height:1.6;">The client-facing Xibalba Solutions landing page for AI agent security and trust engineering.</p><a href="https://github.com/XibalbaTechSol/XibalbaTechSol.github.io" target="_blank" rel="noopener" style="font-family:var(--font-mono, monospace); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/XibalbaTechSol.github.io &rarr;</a></div>
+            </div>
+            <p style="margin-top:2rem;">Live surfaces: <a href="https://xibalba-shield.onrender.com" target="_blank" rel="noopener noreferrer">Xibalba Shield</a> &middot; <a href="https://cortex-managed-pilot.onrender.com" target="_blank" rel="noopener noreferrer">Super-Cortex managed pilot</a> &middot; <a href="https://integrity-console-test.onrender.com" target="_blank" rel="noopener noreferrer">Integrity Console</a></p>
+        </section>
+
         <section id="founder" class="about-section">
             <div class="container">
                 <div class="split animate-in">
@@ -508,7 +532,7 @@ print(<span class="code-val">f"AIS Multiplicative: {reward_result.ais_score:.1f}
                             With <strong>9+ years of design engineering experience</strong>, I model autonomous agents through the lens of modern control theory, partial differential equations, and topological graph manifolds. My core thesis is immutable: <strong>trust is a physical and topological invariant that must be engineered into the mathematics and the silicon</strong>, never outsourced to probabilistic language models.
                         </p>
                         <p>
-                            Through Xibalba Solutions, we provide enterprise foundries and research institutions with mathematically sound, HIPAA-compliant, and cryptographically verified autonomous systems.
+                            Through Xibalba Solutions, we provide enterprise foundries and research institutions with mathematically grounded, HIPAA-aware, and cryptographically verifiable autonomous systems.
                         </p>
                         <a href="https://linkedin.com/in/jacobvickers" target="_blank" rel="noopener" class="link-glow">Connect on LinkedIn →</a>
                     </div>
@@ -567,15 +591,15 @@ print(<span class="code-val">f"AIS Multiplicative: {reward_result.ais_score:.1f}
                                 </div>
                             </div>
                             <div style="display: flex; gap: 1rem; margin-top: 2rem;">
-                                <a href="https://github.com/XibalbaTechSol" target="_blank" class="btn-outline btn-sm" rel="noopener">GitHub</a>
-                                <a href="https://x.com/JacobSVickers" target="_blank" class="btn-outline btn-sm" rel="noopener">X / Twitter</a>
-                                <a href="https://linkedin.com/in/jacobvickers" target="_blank" class="btn-outline btn-sm" rel="noopener">LinkedIn</a>
+                                <a href="https://github.com/XibalbaTechSol" target="_blank" class="btn-outline btn-sm" rel="noopener noreferrer">GitHub</a>
+                                <a href="https://x.com/JacobSVickers" target="_blank" class="btn-outline btn-sm" rel="noopener noreferrer">X / Twitter</a>
+                                <a href="https://linkedin.com/in/jacobvickers" target="_blank" class="btn-outline btn-sm" rel="noopener noreferrer">LinkedIn</a>
                             </div>
                         </div>
                     </div>
 
                     <div class="split-media">
-                        <form id="contact-form" action="/contact" method="POST" class="card" style="padding: 2.5rem;">
+                        <form id="contact-form" action="https://xibalba-solutions-site.onrender.com/contact" method="POST" class="card" style="padding: 2.5rem;">
                             <input type="hidden" name="source_page" value="Homepage">
                             <h3 style="margin-bottom: 1.5rem;">Schedule an Architecture Review</h3>
                             <div style="margin-bottom: 1.25rem;">
@@ -641,7 +665,7 @@ print(<span class="code-val">f"AIS Multiplicative: {reward_result.ais_score:.1f}
             <div class="footer-column">
                 <h4>The 4 Pillars</h4>
                 <ul class="footer-links">
-                    <li><a href="https://github.com/XibalbaTechSol/xibalba-cortex">Xibalba Cortex (Knowledge Graph)</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/super-cortex">Xibalba Cortex (Knowledge Graph)</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/integrity-core">Integrity Core (Proof Oracle)</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/xibalba-shield">Xibalba Shield (Kernel EDR)</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/integrity-console">Integrity Console (3D Cockpit)</a></li>

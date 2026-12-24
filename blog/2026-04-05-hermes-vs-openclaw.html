@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com 'sha256-Bqb8NdFnjo1PJgEw6pnlCXctPgPVUQn6V3k6K2mAk8I='; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https://xibalba-solutions-site.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self' https://xibalba-solutions-site.onrender.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Brain vs. The Body: Decoding Hermes 3 and OpenClaw Architectures | Xibalba Blog</title>
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -133,7 +135,7 @@ sequenceDiagram
     <script src="../js/main.js"></script>
 
     <!-- Mermaid: High-Fidelity Vector Flowcharts -->
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js" integrity="sha384-+NGfjU8KzpDLXRHduEqW+ZiJr2rIg+cidUVk7B51R5xK7cHwMKQfrdFwGdrq1Bcz" crossorigin="anonymous"></script>
     <script>
         mermaid.initialize({
             startOnLoad: true,

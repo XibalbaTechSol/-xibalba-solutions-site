@@ -189,3 +189,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // exist in index.html -- that content was removed as unverifiable/misleading. Removed the
     // dead JS along with it rather than leaving it as inert but confusing leftover code.
 });
+
+// KaTeX auto-render (moved from inline onload handler so CSP needs no unsafe-inline)
+document.addEventListener('DOMContentLoaded', () => {
+    if (typeof renderMathInElement === 'function') {
+        renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});
+    }
+});
