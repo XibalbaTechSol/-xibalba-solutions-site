@@ -7,3 +7,11 @@ screenshots/
 
 .venv_test/
 reports/
+
+# Secrets — never commit (keep only the template)
+.env
+.env.*
+!.env.example
+
+# GitHub Pages staging output (built in CI from public assets only)
+_site/
