@@ -2,15 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com ; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https://xibalba-solutions-site.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self' https://xibalba-solutions-site.onrender.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Integrity Protocol | Navigational AI Reward & Slashing Standard | Xibalba Solutions</title>
     <meta name="description" content="Technical specification for the Integrity Protocol: closed-loop reinforcement learning reward function (AIS), multiplicative zero-tolerance scoring, and programmatic on-chain slashing.">
     <link rel="icon" href="./favicon.ico" sizes="any">
     <link rel="icon" href="./favicon.png" type="image/png">
     <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 </head>
 <body class="theme-obsidian">
 
@@ -228,7 +230,7 @@
             <div class="footer-column">
                 <h4>The 4 Pillars</h4>
                 <ul class="footer-links">
-                    <li><a href="https://github.com/XibalbaTechSol/xibalba-cortex">Xibalba Cortex</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/super-cortex">Super-Cortex</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/integrity-core">Integrity Core</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/xibalba-shield">Xibalba Shield</a></li>
                     <li><a href="https://github.com/XibalbaTechSol/integrity-console">Integrity Console</a></li>
